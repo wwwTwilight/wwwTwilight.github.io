@@ -217,3 +217,21 @@ off 从...移开，**来自于**
 robust adj. 强健的，坚固的，稳健的，**发达的，有实力的**
 
 identify v. 识别，认出，**理解，共情**
+
+live through 经历，熬过
+
+longevity n. 长寿，寿命
+
+ill-equipped adj. 装备不良的，准备不足的
+
+chip away at v. 一点点削弱，逐渐削弱
+
+make up for v. 弥补，补偿
+
+premise n. 前提，假设 v. 以...为前提
+
+premium n. 溢价
+
+synthesis n. 综合，合成，综合体
+
+synthesize v. 综合，合成
