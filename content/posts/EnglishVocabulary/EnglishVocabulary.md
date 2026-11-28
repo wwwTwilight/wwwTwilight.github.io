@@ -235,3 +235,7 @@ premium n. 溢价
 synthesis n. 综合，合成，综合体
 
 synthesize v. 综合，合成
+
+operate v. 操作，**工作**
+
+literacy n. 素养
