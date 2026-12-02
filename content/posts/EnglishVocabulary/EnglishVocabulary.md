@@ -239,3 +239,5 @@ synthesize v. 综合，合成
 operate v. 操作，**工作**
 
 literacy n. 素养
+
+feed on v. 以...为食，靠...生存
