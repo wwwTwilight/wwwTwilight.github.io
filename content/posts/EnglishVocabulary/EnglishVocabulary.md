@@ -241,3 +241,7 @@ operate v. 操作，**工作**
 literacy n. 素养
 
 feed on v. 以...为食，靠...生存
+
+still adv. 仍然，依然，**虽然如此，不过**
+
+lure v. 吸引，诱惑
