@@ -249,3 +249,31 @@ lure v. 吸引，诱惑
 upon prep. 在...之上，**一...就...**
 
 literacy n. 读写能力，**素养**
+
+buzz n. 嗡嗡声，**热议** v. 发出嗡嗡声，**热议**
+
+buzzing adj. 热议的，兴奋的，充满活力的
+
+provocative adj. 挑衅的，煽动的，**引发思考的**
+
+perception n. 认知
+
+genuine adj. 真的，纯的，真诚的
+
+sentiment n. 情感
+
+intertwine v. 交织，缠绕
+
+domestication n. 驯养
+
+testimony n. 证词
+
+portray v. 描绘，描写，扮演
+
+afloat adj. 漂浮的，**在流通中**，在活动中，生存着的
+
+glut n. 供过于求，过剩 v. 使过量，使充斥
+
+nostagia n. 怀旧，乡愁
+
+wary adj. 谨慎的，机警的
