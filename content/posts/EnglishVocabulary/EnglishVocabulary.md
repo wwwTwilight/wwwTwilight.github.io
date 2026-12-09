@@ -277,3 +277,39 @@ glut n. 供过于求，过剩 v. 使过量，使充斥
 nostagia n. 怀旧，乡愁
 
 wary adj. 谨慎的，机警的
+
+rejoece v. 高兴，欣喜
+
+conscious adj. 有意识的，神志清醒的，**自觉的**
+
+consensus n. 共识，舆论，一致同意
+
+conscience n. 良心，道德心
+
+curate v. 整理
+
+serendipity n. 意外发现珍奇事物的本领，机缘凑巧
+
+pretentious adj. 自命不凡的 unpretentious adj. 谦逊的，朴实无华的
+
+fret v. 烦恼，焦虑，侵蚀
+
+cadence n. 节奏，抑扬顿挫，韵律
+
+testament n. 遗嘱，证据，证明
+
+oversee v. 监督，管理
+
+foolproof adj. 万无一失的，简单易行的
+
+bountiful adj. 丰富的，慷慨的
+
+lucid adj. 清晰的，明了的
+
+daunting adj. 令人生畏的，使人气馁的
+
+stamina n. 耐力，持久力
+
+discourse n. 讨论，辩论
+
+unfold v. 展开，呈现，逐渐显露，**进行**
