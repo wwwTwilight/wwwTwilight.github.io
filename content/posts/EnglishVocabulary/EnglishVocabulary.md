@@ -278,7 +278,7 @@ nostagia n. 怀旧，乡愁
 
 wary adj. 谨慎的，机警的
 
-rejoece v. 高兴，欣喜
+rejoice v. 高兴，欣喜
 
 conscious adj. 有意识的，神志清醒的，**自觉的**
 
