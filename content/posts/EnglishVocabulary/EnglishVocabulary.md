@@ -313,3 +313,23 @@ stamina n. 耐力，持久力
 discourse n. 讨论，辩论
 
 unfold v. 展开，呈现，逐渐显露，**进行**
+
+excavation n. 挖掘，发掘，开凿
+
+alien adj. 外国的，陌生的 n. 外星人，外侨
+
+relocate v. 重新安置，搬迁
+
+preserve v. 保护，保存，维持 n. 保护区
+
+reserve n. 储备，预订，保留 v. 预订，保留
+
+resume v. **重新开始，继续，恢复** n. 简历
+
+commission n. 委员会，佣金，委托 v. **委托，任命，授权**
+
+pedagogy n. 教育学，教学法
+
+replicate v. 复制，重复
+
+reward n. 奖励，**回报**
