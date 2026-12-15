@@ -333,3 +333,5 @@ pedagogy n. 教育学，教学法
 replicate v. 复制，重复
 
 reward n. 奖励，**回报**
+
+ephemeral adj. 短暂的，转瞬即逝的
