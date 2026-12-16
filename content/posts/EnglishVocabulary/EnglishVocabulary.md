@@ -32,7 +32,7 @@ setback n. 挫折，障碍
 
 notion n. 概念，想法
 
-convention n. 传统，习俗，**规约**
+convention n. 传统，习俗，**规约**，惯例
 
 preserve v. 保护，保存，维持 n. 保护区，（某人或某个团体的）专属领域
 
@@ -335,3 +335,27 @@ replicate v. 复制，重复
 reward n. 奖励，**回报**
 
 ephemeral adj. 短暂的，转瞬即逝的
+
+tamper v. 篡改，干预，削弱
+
+defiance n. 蔑视，挑战，反抗
+
+breadth n. 宽度，广度，范围
+
+inquisitive adj. 好奇的，爱打听的，好学的
+
+implore v. 恳求，哀求
+
+pool n. 水塘，游泳池，**资源的集合 v. 集中资源，合伙经营**
+
+in terms of 就...而言，按照...来说
+
+hoard v. 囤积，囤藏 n. 囤积物，贮藏物
+
+hype n. 炒作，宣传 v. 炒作，宣传
+
+content n. 内容，目录，满足 v. **使满足**
+
+contented adj. 满足的，满意的
+
+course n. 课程，**路线，过程 v. 追赶，追逐**
